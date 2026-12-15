@@ -1,5 +1,4 @@
 import type { Preferences, Region } from '../types';
-// Draft driving minutes. Missing direct pairs route via CBD: conservative, not live routing.
 const cbd: Record<Region, number> = {
   newlynn: 35,
   cbd: 0,
@@ -62,5 +61,4 @@ export function travel(
   };
 }
 
-// Fixed assumptions for this small group trip; not configurable in the main flow.
 export const GROUP_PREFERENCES: Preferences = {name:'',base:'newlynn',transport:'car',buffer:30,early:true,late:true,maxDifficulty:'Moderate'};

@@ -1,10 +1,10 @@
 # Auckland Escape ’26
 
-Five days around Auckland, starting from New Lynn. 23–27 December 2026.
+A static trip planner for 23–27 December 2026, based in New Lynn.
 
-Read the itinerary, add your commitments, review all five days and hit **Plan**. It shows what you can join fully, partly or miss. Multiple shifts and overnight commitments work too. Your schedule stays in your browser.
+Read the itinerary, add commitments for each day, then click **Plan** to see what you can attend fully or partly. Your schedule is saved in your browser.
 
-## Run it
+## Run
 
 Use Node 22.
 
@@ -13,28 +13,21 @@ npm ci
 npm run dev
 ```
 
-Checks and production build:
-
 ```sh
 npm test
 npm run build
 ```
 
-## Put it on Netlify
+## Deploy
 
-Connect the Git repository. The settings are already in `netlify.toml`:
+Connect the GitHub repository to Netlify. Build command: `npm run build`. Publish folder: `dist`.
 
-- Build command: `npm run build`
-- Publish folder: `dist`
+For manual deployment, build locally and upload `dist/`.
 
-Or build locally and upload `dist/`. No keys, accounts or backend to configure. The trip does not need its own enterprise platform.
+## Edit
 
-## Edit the trip
+- Places, timings and sources: `src/data/trip.ts`
+- Travel allowances: `src/services/travel.ts`
+- Attendance logic: `src/services/scheduler.ts`
 
-Places, times and source links live in `src/data/trip.ts`. Travel allowances live in `src/services/travel.ts`. The matching logic is in `src/services/scheduler.ts`.
-
-The route includes food, rest and slower walking. Travel allowances are padded estimates; Auckland traffic has declined to sign a guarantee. Check weather, roads and track access before leaving. Public transport routes still need checking separately.
-
-Times are Auckland local time, limited to this December trip. Copy and calendar exports leave out private commitments.
-
-See PROJECT.md for the plan and ROADMAP.md for the few remaining checks.
+Travel times are estimates. Check weather, roads and track access before leaving.

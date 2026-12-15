@@ -11,7 +11,6 @@ import type { Plan, PlannerState } from './types';
 function restore() {
   try {
     const saved=load(localStorage);
-    // Preserve commitments, but retire the old preference dashboard and base assumptions.
     saved.state.preferences={...GROUP_PREFERENCES,transport:saved.state.preferences.transport};
     return saved;
   } catch { return {state:initialState(),generatedFingerprint:null,error:'Browser saving is unavailable. Keep this tab open while planning.'}; }

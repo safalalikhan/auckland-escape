@@ -1,6 +1,6 @@
 # Auckland Escape ’26
 
-A small trip planner for a group of friends spending 23–27 December 2026 around Auckland, starting from New Lynn.
+A small trip planner for a group of friends spending 23-27 December 2026 around Auckland, starting from New Lynn.
 
 ## Why we built it
 

@@ -117,7 +117,7 @@ export function Availability({
             <span>
               <strong>{completed.length} of 5</strong> days reviewed
             </span>
-            <span>23–27 December 2026</span>
+            <span>23-27 December 2026</span>
           </div>
           <div className="progress-track">
             <span style={{ width: `${completed.length * 20}%` }} />
@@ -177,7 +177,7 @@ export function Availability({
                       <span
                         key={c.id}
                         style={{ left: `${start / 14.4}%`, width: `${(end - start) / 14.4}%` }}
-                        title={`${timeLabel(c.start)}–${timeLabel(c.end)}`}
+                        title={`${timeLabel(c.start)}-${timeLabel(c.end)}`}
                       />
                     );
                   })}
@@ -227,7 +227,7 @@ export function Availability({
                 <div>
                   <strong>{c.label || 'Busy period'}</strong>
                   <p>
-                    {shortDate(c.start.slice(0, 10))} · {timeLabel(c.start)}–
+                    {shortDate(c.start.slice(0, 10))} · {timeLabel(c.start)}-
                     {c.end.slice(0, 10) !== c.start.slice(0, 10)
                       ? shortDate(c.end.slice(0, 10)) + ' · '
                       : ''}
@@ -394,7 +394,7 @@ export function Availability({
           <label>Travel for this plan
             <select value={state.preferences.transport} onChange={e=>update({...state,preferences:{...state.preferences,transport:e.target.value as 'car'|'public'}})}>
               <option value="car">Car / arranged shared ride</option>
-              <option value="public">Public transport — check routes separately</option>
+              <option value="public">Public transport ,  check routes separately</option>
             </select>
           </label>
           <p>{ready ? 'All five days reviewed. See what you can attend.' : `Review ${5-completed.length} remaining ${5-completed.length===1?'day':'days'} before planning.`}</p>

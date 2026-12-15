@@ -51,7 +51,7 @@ describe('availability journey', () => {
     await user.click(screen.getByRole('button', { name: /Edit Morning shift/ }));
     fireEvent.change(screen.getByLabelText('End time'), { target: { value: '13:00' } });
     await user.click(screen.getByRole('button', { name: 'Save commitment' }));
-    expect(screen.getByText(/9:00 am–1:00 pm/)).toBeTruthy();
+    expect(screen.getByText(/9:00 am-1:00 pm/)).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /Delete Evening shift/ }));
     expect(screen.queryByText('Evening shift')).toBeNull();
     expect(screen.getByText('Morning shift')).toBeTruthy();

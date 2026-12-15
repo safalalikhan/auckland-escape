@@ -18,7 +18,7 @@ export function validateCommitment(c: Commitment): string | null {
     if (end <= start)
       return 'End must be after start. For an overnight shift, choose the following end date.';
     if (start < instant('2026-12-23T00:00') || end > instant('2026-12-28T00:00'))
-      return 'Keep commitments within 23–27 December (ending by midnight).';
+      return 'Keep commitments within 23-27 December (ending by midnight).';
     return null;
   } catch {
     return 'Enter a valid start and end date and time.';

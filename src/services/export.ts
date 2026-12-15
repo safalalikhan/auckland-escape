@@ -3,14 +3,14 @@ import { selected } from './scheduler';
 import { shortDate, timeLabel } from './time';
 export function planText(plan: Plan): string {
   return [
-    'Auckland Escape ’26 — my draft group plan',
+    'Auckland Escape ’26 ,  my draft group plan',
     'All times Pacific/Auckland. Visitor information reviewed where linked; recheck current conditions and access.',
     '',
     ...plan.items
       .filter(selected)
       .map(
         (i) =>
-          `${shortDate(i.activity.date)} · ${timeLabel(i.start!)}–${timeLabel(i.end!)} · ${i.activity.name}${i.status === 'partial' ? ' (partial attendance)' : ''}`
+          `${shortDate(i.activity.date)} · ${timeLabel(i.start!)}-${timeLabel(i.end!)} · ${i.activity.name}${i.status === 'partial' ? ' (partial attendance)' : ''}`
       ),
     '',
     'Travel estimates are provisional. Food, fuel and parking are extra.',
